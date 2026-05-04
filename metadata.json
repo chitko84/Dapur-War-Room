@@ -1,0 +1,12 @@
+{
+  "name": "Dapur War Room",
+  "description": "AI-powered Malaysian cook-or-order decision engine. Analyze your kitchen ingredients and decide if you should cook or order delivery.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "IMAGE_ANALYSIS",
+    "DECISION_ENGINE"
+  ]
+}
